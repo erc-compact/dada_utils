@@ -1,0 +1,7 @@
+*.o
+distribute_new
+toy_beamformer
+merge_filterbanks
+tests/validation_run/
+tests/*.out
+__pycache__/
